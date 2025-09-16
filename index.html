@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveling Landing Page</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+
+    <!-- Font-CSS  space mono-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Geist+Mono:wght@100..900&family=MuseoModerno:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Font-CSS monoton -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+    <!-- fontawsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!--Swiper JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="inner">
+                <div class="header-logo">
+                    <div class="site-logo">
+                        <img src="./asserts/logo.png" alt="Logo">
+                    </div>
+                </div>
+                <div class="header-nav">
+                    <nav>
+                        <ul>
+                            <li><a href="#">Paket Perjalanan</a></li>
+                            <li><a href="#">Destinasi</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Tentang Kami</a></li>
+                            <li><a href="#">Hubungi Kami</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <div class="inner">
+                    <div class="hero-content">
+                        <h1>Selamat Datang di <span>Pesonaku!</span></h1>
+                        <h2>Jelajahi Dunia Bersama Kami</h2>
+                        <a href="#">Temukan Paket Perjalanan <i class="fa-solid fa-arrow-right"
+                                style="color: #ffffff;"></i></a>
+                    </div>
+                    <div class="vertical-search" id="search-btn">
+                        <input type="text" placeholder="Jelajahi...">
+                        <i class="fa fa-search vertical-search-icon"></i>
+                    </div>
+
+                    <div class="search-overlay" id="search-overlay">
+                        <a href="#" class="search-close" id="search-close"><i class="fa fa-times"></i></a>
+                        <div class="search-wrapper">
+                            <form action="" class="search-form">
+                                <input type="text" placeholder="Search..." class="search-input">
+                                <i class="fa fa-search search-icon"><input type="submit" value=""></i>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+
+        </section>
+
+
+        <section class="culture">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <h3>Eksplorasi Budaya yang Kaya</h3>
+                        <h4>keajaiban yang unik di setiap sudutnya.</h4>
+                    </div>
+                    <div class="swiper culture-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide culture-slide"><img class="culture-img"
+                                    src="./asserts/hero-image.png" alt="slide 1"></div>
+                            <div class="swiper-slide culture-slide"><img class="culture-img"
+                                    src="./asserts/sliderimage2.png" alt="slide 2"></div>
+                            <div class="swiper-slide culture-slide"><img class="culture-img"
+                                    src="./asserts/sliderimage3.png" alt="slide 3"></div>
+                            <div class="swiper-slide culture-slide"><img class="culture-img"
+                                    src="./asserts/3-sliderimage.png" alt="slide 4"></div>
+                            <div class="swiper-slide culture-slide"><img class="culture-img"
+                                    src="./asserts/galeryimage.png" alt="slide 5"></div>
+                            <div class="swiper-slide culture-slide"><img class="culture-img"
+                                    src="./asserts/footerimage.png" alt="slide 6"></div>
+                        </div>
+                        <div class="swiper-button culture-prev"><i class="fa-solid fa-arrow-left"
+                                style="color: #ffffff;"></i></div>
+                        <div class="swiper-button culture-next"><i class="fa-solid fa-arrow-right"
+                                style="color: #ffffff;"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="traveling-packages">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <h3>Paket Perjalanan Unggulan</h3>
+                        <h4>keajaiban yang unik di setiap sudutnya.</h4>
+                    </div>
+                    <div class="pakages">
+                        <div class="package-slider">
+                            <div class="packages-swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- Slide 1 -->
+                                    <div class="swiper-slide package-slide package-card">
+                                        <div class="upper">
+                                            <img src="./asserts/hero-image.png" alt="Nusa Penida">
+                                            <div class="package-meta">
+                                                <span><i class="fa-solid fa-star" style="color: #cea101;"></i>
+                                                    4.8</span>
+                                                <span>⏱ 7 Hari / 6 Malam</span>
+                                            </div>
+                                        </div>
+                                        <div class="package-info">
+                                            <div class="card-hilight">
+                                                <h3>Nusa Penida</h3>
+                                                <p>Rasakan kegembiraan dan keajaiban alam liar</p>
+                                            </div>
+                                            <a href="#" class="package-btn">Jelajahi Penawaran →</a>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 2 -->
+                                    <div class="swiper-slide package-slide package-card">
+                                        <div class="upper">
+                                            <img src="./asserts/sliderimage2.png" alt="Bali Tour">
+                                            <div class="package-meta">
+                                                <span><i class="fa-solid fa-star" style="color: #cea101;"></i>
+                                                    4.9</span>
+                                                <span>⏱ 5 Hari / 4 Malam</span>
+                                            </div>
+                                        </div>
+                                        <div class="package-info">
+                                            <div class="card-hilight">
+                                                <h3>Bali Tour</h3>
+                                                <p>Menjelajahi pantai & budaya Bali</p>
+                                            </div>
+                                            <a href="#" class="package-btn">Jelajahi Penawaran →</a>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 3 -->
+                                    <div class="swiper-slide package-slide package-card">
+                                        <div class="upper">
+                                            <img src="./asserts/sliderimage3.png" alt="Lombok">
+                                            <div class="package-meta">
+                                                <span><i class="fa-solid fa-star" style="color: #cea101;"></i>
+                                                    4.7</span>
+                                                <span>⏱ 6 Hari / 5 Malam</span>
+                                            </div>
+                                        </div>
+                                        <div class="package-info">
+                                            <div class="card-hilight">
+                                                <h3>Lombok</h3>
+                                                <p>Keindahan pulau & gunung berapi</p>
+                                            </div>
+                                            <a href="#" class="package-btn">Jelajahi Penawaran →</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="packages-swiper swiper-initialized swiper-horizontal swiper-backface-hidden">
+                        <div class="swiper-wrapper" id="swiper-wrapper-1a483db89dafbf82" aria-live="off"
+                            style="transform: translate3d(-537px, 0px, 0px); transition-duration: 0ms; transition-delay: 0ms;">
+                            <div class="swiper-slide package-slide package-card swiper-slide-prev" role="group"
+                                data-swiper-slide-index="0" style="margin-right: 30px;"> <img
+                                    src="./asserts/hero-image.png" alt="Nusa Penida">
+                                <div class="package-info">
+                                    <div class="package-meta"> <span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.8</span> <span>⏱ 7 Hari / 6
+                                            Malam</span> </div>
+                                    <h3>Nusa Penida</h3>
+                                    <p>Rasakan kegembiraan dan keajaiban alam liar</p> <a href="#"
+                                        class="package-btn">Jelajahi
+                                        Penawaran →</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide package-slide package-card swiper-slide-active" role="group"
+                                data-swiper-slide-index="1" style="margin-right: 30px;"> <img
+                                    src="./asserts/hero-image.png" alt="Bali Tour">
+                                <div class="package-info">
+                                    <div class="package-meta"> <span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.9</span> <span>⏱ 5 Hari / 4
+                                            Malam</span> </div>
+                                    <h3>Bali Tour</h3>
+                                    <p>Menjelajahi pantai &amp; budaya Bali</p> <a href="#" class="package-btn">Jelajahi
+                                        Penawaran
+                                        →</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide package-slide package-card swiper-slide-next" role="group"
+                                data-swiper-slide-index="2" style="margin-right: 30px;"> <img
+                                    src="./asserts/sliderimage2.png" alt="Lombok">
+                                <div class="package-info">
+                                    <div class="package-meta"> <span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.7</span> <span>⏱ 6 Hari / 5
+                                            Malam</span> </div>
+                                    <h3>Lombok</h3>
+                                    <p>Keindahan pulau &amp; gunung berapi</p> <a href="#" class="package-btn">Jelajahi
+                                        Penawaran
+                                        →</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide package-slide package-card swiper-slide-next" role="group"
+                                data-swiper-slide-index="2" style="margin-right: 30px;"> <img
+                                    src="./asserts/sliderimage3.png" alt="Lombok">
+                                <div class="package-info">
+                                    <div class="package-meta"> <span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.7</span> <span>⏱ 6 Hari / 5
+                                            Malam</span> </div>
+                                    <h3>Lombok</h3>
+                                    <p>Keindahan pulau &amp; gunung berapi</p> <a href="#" class="package-btn">Jelajahi
+                                        Penawaran
+                                        →</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide package-slide package-card swiper-slide-next" role="group"
+                                data-swiper-slide-index="2" style="margin-right: 30px;"> <img
+                                    src="./asserts/hero-image.png" alt="Lombok">
+                                <div class="package-info">
+                                    <div class="package-meta"> <span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.7</span> <span>⏱ 6 Hari / 5
+                                            Malam</span> </div>
+                                    <h3>Lombok</h3>
+                                    <p>Keindahan pulau &amp; gunung berapi</p> <a href="#" class="package-btn">Jelajahi
+                                        Penawaran
+                                        →</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide package-slide package-card swiper-slide-next" role="group"
+                                data-swiper-slide-index="2" style="margin-right: 30px;"> <img
+                                    src="./asserts/sliderimage2.png" alt="Lombok">
+                                <div class="package-info">
+                                    <div class="card-head">
+                                        <div class="package-meta">
+                                            <span><i class="fa-solid fa-star" style="color: #cea101;"></i> 4.7</span>
+                                            <span>⏱ 6 Hari / 5 Malam</span>
+                                        </div>
+                                        <h3>Lombok</h3>
+                                        <p>Keindahan pulau &amp; gunung berapi</p>
+                                    </div>
+                                    <a href="#" class="package-btn">Jelajahi Penawaran <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="about">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <h3>Tentang Kami</h3>
+                        <h4>Kami akan membawakan padamu pengalaman menakjubkan</h4>
+                    </div>
+                    <div class="about-grid">
+                        <div class="about-points">
+                            <div class="point">
+                                <i class="fa-solid fa-star"></i>
+                                <div>
+                                    <h5>Kualitas</h5>
+                                    <p>Kami berkomitmen untuk menyediakan layanan berkualitas tinggi dan pengalaman yang
+                                        memuaskan bagi pelanggan kami.</p>
+                                </div>
+                            </div>
+                            <div class="point">
+                                <i class="fa-solid fa-leaf"></i>
+                                <div>
+                                    <h5>Keberlanjutan</h5>
+                                    <p>Kami mengutamakan praktik bisnis yang ramah lingkungan dan berkelanjutan.</p>
+                                </div>
+                            </div>
+                            <div class="point">
+                                <i class="fa-solid fa-scale-balanced"></i>
+                                <div>
+                                    <h5>Keadilan</h5>
+                                    <p>Kami berpegang pada prinsip keadilan dalam semua aspek bisnis kami, dari harga
+                                        hingga kemitraan.</p>
+                                </div>
+                            </div>
+                            <div class="point">
+                                <i class="fa-solid fa-earth-asia"></i>
+                                <div>
+                                    <h5>Keberagaman</h5>
+                                    <p>Kami menghargai keberagaman budaya dan menyediakan pengalaman yang inklusif bagi
+                                        semua.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-media">
+                            <img src="./asserts/4sectionimage.png" alt="Tentang Kami">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <h3>Testimoni Pelanggan Setia</h3>
+                        <h4>Apa kata mereka tentang kami?</h4>
+                    </div>
+                    <div class="testimonials-swiper swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide testimonial-slide testimonial-card">
+                                <div class="t-avatar">
+                                    <img src="./asserts/testimonialimage.png" alt="avatar">
+                                </div>
+                                <div class="t-card">
+                                    <p>Pengalaman perjalanan yang luar biasa, panduan ramah dan destinasi menakjubkan.
+                                    </p>
+                                    <div class="t-meta"><span>Ahmad R., Surabaya</span><span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.8</span></div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide testimonial-slide testimonial-card">
+                                <div class="t-avatar"><img src="./asserts/testimonialimage.png" alt="avatar"></div>
+
+                                <div class="t-card">
+                                    <p>Layanan profesional, semua sesuai harapan. Sangat direkomendasikan!</p>
+                                    <div class="t-meta"><span>Dewi A., Bandung</span><span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 5.0</span></div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide testimonial-slide testimonial-card">
+                                <div class="t-avatar"><img src="./asserts/testimonialimage.png" alt="avatar"></div>
+
+                                <div class="t-card">
+                                    <p>Itinerary mantap, akomodasi nyaman, perjalanan jadi mudah.</p>
+                                    <div class="t-meta"><span>Yuda K., Bali</span><span><i class="fa-solid fa-star"
+                                                style="color: #cea101;"></i> 4.7</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination t-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <div class="gallery-head-row">
+                            <div>
+                                <h3>Galeri Foto</h3>
+                                <h4>Memori menakjubkan yang tak terlupakan</h4>
+                            </div>
+                            <a href="#" class="btn-outline">Lihat Galeri Lainnya <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="gallery-grid">
+                        <div class="g g-1"><img src="./asserts/galeryimage.png" alt="galery"></div>
+                        <div class="g g-2"><img src="./asserts/hero-image.png" alt="galery"></div>
+                        <div class="g g-3"><img src="./asserts/sliderimage2.png" alt="galery"></div>
+                        <div class="g g-hero"><img src="./asserts/3-sliderimage.png" alt="galery"></div>
+                        <div class="g g-4"><img src="./asserts/sliderimage3.png" alt="galery"></div>
+                        <div class="g g-5"><img src="./asserts/4sectionimage.png" alt="galery"></div>
+                        <div class="g g-6"><img src="./asserts/galeryimage.png" alt="galery"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="holiday">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <div class="holiday-head-row">
+                            <div>
+                                <h3>Urlaubsplaner</h3>
+                                <h4>Finden Sie Ihr nächstes Abenteuer</h4>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Search Form -->
+                    <form action="" class="holiday-form">
+                        <!-- Top Search Input -->
+                        <div class="search-input">
+                            <input type="text" placeholder="Suche nach Reisezielen, Hotels oder Aktivitäten...">
+                            <i class="fas fa-search"></i>
+                        </div>
+
+                        <!-- Grid Filters -->
+                        <div class="search-grid">
+                            <div class="field">
+                                <label for="destination">Reiseziel</label>
+                                <select id="destination">
+                                    <option value="">Bitte wählen</option>
+                                    <option value="paris">Paris</option>
+                                    <option value="dubai">Dubai</option>
+                                    <option value="bali">Bali</option>
+                                    <option value="istanbul">Istanbul</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="guests">Personen</label>
+                                <select id="guests">
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 Personen</option>
+                                    <option value="3">3 Personen</option>
+                                    <option value="4+">4+ Personen</option>
+                                </select>
+                            </div>
+
+
+                            <div class="field">
+                                <label for="guests">Personen</label>
+                                <select id="guests">
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 Personen</option>
+                                    <option value="3">3 Personen</option>
+                                    <option value="4+">4+ Personen</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="guests">Personen</label>
+                                <select id="guests">
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 Personen</option>
+                                    <option value="3">3 Personen</option>
+                                    <option value="4+">4+ Personen</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="guests">Personen</label>
+                                <select id="guests">
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 Personen</option>
+                                    <option value="3">3 Personen</option>
+                                    <option value="4+">4+ Personen</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button class="btn-primary">Alle Angebote ansehen <i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="inner">
+                    <div class="head">
+                        <h3>Jangan Ragu Hubungi Kami</h3>
+                        <h4>Kami menantikan keseruan yang menanti kita</h4>
+                    </div>
+                    <div class="contact-grid">
+                        <form class="contact-form" action="#" method="post">
+                            <div class="form-field">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" placeholder="Nama Lengkap" required>
+                            </div>
+                            <div class="form-field">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Kirim Pertanyaanmu <i
+                                    class="fa-solid fa-arrow-right"></i></button>
+                        </form>
+
+                        <div class="contact-info">
+                            <ul>
+                                <li><i class="fa-solid fa-location-dot"></i> Jl. Jendral Sudirman No. 123, Jakarta
+                                    Pusat, Indonesia</li>
+                                <li><i class="fa-solid fa-phone"></i> (+62) 123-456-789</li>
+                                <li><i class="fa-regular fa-envelope"></i> info@pesonaku.com</li>
+                                <li><i class="fa-regular fa-clock"></i> Senin - Jumat: 09.00 - 17.00 WIB</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <ul>
+                            <li><a href=""><i class="fa-brands fa-instagram"
+                                        style="color: #ffffff;"></i>@pesonaku_official</a></li>
+                            <li><a href=""><i class="fa-brands fa-facebook-f"
+                                        style="color: #ffffff;"></i>Pesonaku.id</a></li>
+                            <li><a href=""><i class="fa-brands fa-twitter" style="color: #ffffff;"></i>@pesonaku.id</a>
+                            </li>
+                            <li><a href=""><i class="fa-brands fa-square-youtube"
+                                        style="color: #ffffff;"></i>Pesonaku_Official</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bg"></div>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
